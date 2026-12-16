@@ -1,0 +1,6 @@
+{
+  "name": "Celestial Orrery",
+  "description": "Interactive 3D solar system and exoplanet orbital Orrery with Keplerian mechanics, time-scale playback, damped planet focus transitions, and live orbital telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
